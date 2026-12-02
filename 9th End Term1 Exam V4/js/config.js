@@ -1,0 +1,1 @@
+const CONFIG={exam:'9th end term exam',id:'9th-term1-2026-emailjs-v1',seconds:3600,classes:['9b1','9b2','9b3','9b4','9b5','9b6','9b7','9b8'],serviceId:'service_09w87j9',templateId:'template_etd6r9y',publicKey:'UBJohyrgCF5ubMR_R'};
